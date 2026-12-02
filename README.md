@@ -17,12 +17,12 @@
 <!-- ACTIVITY:START -->
 **近 30 天**
 
-- 🔨 提交：**8**
+- 🔨 提交：**9**
 - 🔀 Pull Request：**1**
 - 👀 PR 评审：**0**
 - 📝 Issue：**1**
 
-🔥 连续贡献 **2** 天 · 近一年 **38** 次
+🔥 连续贡献 **2** 天 · 近一年 **39** 次
 <!-- ACTIVITY:END -->
 
 </td>
@@ -34,7 +34,7 @@
 <!-- PR_LIST:START -->
 | Pull Request | 状态 | 创建于 |
 | :--- | :---: | ---: |
-| <a href="https://github.com/Niko1221/Strata/pull/7100">[Engine] Cache frequently streamed Inkling experts in pinned RAM</a><br><sub>Niko1221/Strata #7100</sub> | 🟢 Open | 2026-11-25 |
+| <a href="https://github.com/Niko1221/Strata/pull/7100">[Engine] Cache frequently streamed Inkling experts in pinned RAM</a><br><sub>Niko1221/Strata #7100</sub> | 🟣 Merged | 2026-11-25 |
 
 [查看全部 →](https://github.com/pulls?q=is%3Apr+author%3Acoderchem)
 <!-- PR_LIST:END -->
