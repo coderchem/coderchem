@@ -17,8 +17,8 @@
 <!-- ACTIVITY:START -->
 **近 30 天**
 
-- 🔨 提交：**7**
-- 🔀 Pull Request：**1**
+- 🔨 提交：**0**
+- 🔀 Pull Request：**0**
 - 👀 PR 评审：**0**
 - 📝 Issue：**0**
 
